@@ -1,0 +1,53 @@
+# Active Directory Home Lab
+
+## Overview
+This project demonstrates a basic enterprise Active Directory environment built using Windows Server 2022 and Windows 11 Pro virtual machines.
+
+## Technologies Used
+- Windows Server 2022
+- Active Directory Domain Services
+- DNS
+- Group Policy
+- Windows 11 Pro
+- VirtualBox
+
+## Features
+- Domain Controller configuration
+- Organizational Units
+- User and Group management
+- Group Policy configuration
+- Domain join
+- Authentication monitoring
+- Failed login analysis
+
+## Lab Environment
+
+### Domain Controller
+- Windows Server 2022
+- IP Address: 192.168.1.10
+
+### Client Machine
+- Windows 11 Pro
+- IP Address: 192.168.1.20
+
+## Screenshots
+
+### VM Configuration
+![VM Configuration](screenshots/01-vm-configuration.png)
+
+### Organizational Units
+![Organizational Units](screenshots/05-organizational-units.png)
+
+### Domain Join
+![Domain Join](screenshots/13-domain-join-success.png)
+
+### Failed Login Events
+![Failed Login Events](screenshots/15-failed-login-events.png)
+
+## Lessons Learned
+- Configured a Windows Server Domain Controller
+- Managed Active Directory users and groups
+- Configured Group Policies
+- Joined a Windows client to a domain
+- Troubleshooted networking and firewall issues
+- Analyzed failed authentication logs using Event Viewer

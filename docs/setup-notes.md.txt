@@ -1,0 +1,100 @@
+# Active Directory Home Lab - Setup Notes
+
+## Project Goal
+Build a basic enterprise-style Active Directory lab environment for learning Windows administration, authentication and security monitoring fundamentals.
+
+---
+
+# Environment
+
+## Domain Controller
+- Windows Server 2022
+- Active Directory Domain Services
+- DNS Server
+- IP Address: 192.168.1.10
+
+## Client Machine
+- Windows 11 Pro
+- IP Address: 192.168.1.20
+
+---
+
+# Step 1 - Windows Server Installation
+- Installed Windows Server 2022 virtual machine
+- Configured VirtualBox internal network
+- Assigned static IP address
+- Configured DNS settings
+
+---
+
+# Step 2 - Active Directory Configuration
+- Installed Active Directory Domain Services
+- Promoted server to Domain Controller
+- Created new forest:
+  - corp.local
+
+---
+
+# Step 3 - Organizational Units and Users
+Created Organizational Units:
+- IT
+- HR
+- Servers
+- Workstations
+
+Created users:
+- nikola.admin
+- helpdesk.user
+
+Created groups:
+- IT Support
+- Remote Access
+
+---
+
+# Step 4 - Group Policy Configuration
+Configured:
+- Password Policy
+- Account Lockout Policy
+
+---
+
+# Step 5 - Windows 11 Client Configuration
+- Installed Windows 11 Pro
+- Configured static IP address
+- Configured DNS to Domain Controller
+- Tested network connectivity using:
+  - ping
+  - nslookup
+
+---
+
+# Step 6 - Domain Join
+- Joined Windows 11 client to:
+  - corp.local
+- Authenticated using domain administrator account
+
+---
+
+# Step 7 - Security Monitoring
+- Generated failed login attempts
+- Analyzed Event ID 4625 in Event Viewer
+
+---
+
+# Troubleshooting
+Resolved issues related to:
+- Windows Firewall
+- Network profile configuration
+- DNS configuration
+- Windows 11 Home edition limitations
+
+---
+
+# Lessons Learned
+- Active Directory structure and management
+- Domain authentication process
+- Group Policy basics
+- Windows networking fundamentals
+- Event log analysis
+- Basic troubleshooting workflow
